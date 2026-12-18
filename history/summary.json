@@ -12,8 +12,8 @@
     "uptimeYear": "100.00%",
     "time": 257,
     "timeDay": 367,
-    "timeWeek": 207,
-    "timeMonth": 212,
+    "timeWeek": 217,
+    "timeMonth": 209,
     "timeYear": 242,
     "dailyMinutesDown": {
       "2026-01-14": 23
@@ -32,8 +32,8 @@
     "uptimeYear": "99.42%",
     "time": 410,
     "timeDay": 428,
-    "timeWeek": 370,
-    "timeMonth": 388,
+    "timeWeek": 376,
+    "timeMonth": 382,
     "timeYear": 398,
     "dailyMinutesDown": {
       "2026-01-05": 125,
@@ -51,16 +51,16 @@
     "url": "https://lsp.swift-playground.com/",
     "icon": "https://icons.duckduckgo.com/ip3/lsp.swift-playground.com.ico",
     "slug": "lsp-swift-playground-com",
-    "status": "up",
+    "status": "down",
     "uptime": "92.36%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.15%",
     "uptimeYear": "84.37%",
     "time": 440,
     "timeDay": 415,
-    "timeWeek": 357,
-    "timeMonth": 984,
+    "timeWeek": 363,
+    "timeMonth": 1001,
     "timeYear": 429,
     "dailyMinutesDown": {
       "2025-12-21": 61,
@@ -132,7 +132,8 @@
       "2026-09-19": 55,
       "2026-09-18": 72,
       "2026-10-02": 299,
-      "2026-12-03": 371
+      "2026-12-03": 371,
+      "2026-12-18": 0
     }
   }
 ]
